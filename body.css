@@ -1,0 +1,118 @@
+.section-image1 {
+  background: url("../images/cocaocoffee-removebg-preview.png") no-repeat center center;
+  background-size: cover;
+  width: 30%;
+  height: 400px;
+  margin-left: 0%;
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+.intro {
+    display: block;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10%;
+    padding-top: 20px;
+    background-color: #F5F5DC;
+}
+
+.text1 {
+  font-size: 3.5em;
+  color: #4B2E05;
+  font-weight: bold;
+  font-family: Playfair Display;
+  display: block;
+  text-align: center;
+  text-decoration: none;
+  line-height: 1.2;
+}
+
+.text2 {
+  font-size: 1.5em;
+  color: #4B2E05;
+  font-family: Playfair Display;
+  text-align: center;
+}
+
+.text3 {
+  font-size: 1em;
+  color: #4B2E05;
+  font-family: Playfair Display;
+  text-align: center;
+}
+.section-content1 {
+  width: 50%;
+  text-align: center;
+  gap: 0.1rem;
+  display: inline-block;
+
+
+}
+.section-content1 p {
+  margin: 10px 0px;
+  padding: 0;
+}
+
+.section-image2 {
+  width: 80%;
+  align-items: center;
+
+}
+
+.section1part1 {
+  display: flex;
+  align-items: center;
+  margin-top: 20px;
+  gap: 40px;
+  padding: 0px 20px;
+  justify-content: center;
+}
+
+.section1part2 {
+  display: inline-flex;
+  align-items: center;
+  margin-top: 20px;
+  padding: 20px;
+}
+
+.section1part2 {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 20px;
+  height: 500px; /* ensures visibility */
+}
+
+.section-image2 {
+  display: flex;
+  gap: 20px;
+  width: 100%;
+  justify-content: center;
+}
+
+.coffeeimage1,
+.coffeeimage2,
+.coffeeimage3 {
+  width: 300px;
+  height: 400px;
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  border-radius: 25px;
+  overflow: hidden;
+}
+
+.coffeeimage1 {
+  background-image: url("../images/coffeedrink1.jpg");
+}
+
+.coffeeimage2 {
+  background-image: url("../images/coffeedrink2.jpg");
+}
+
+.coffeeimage3 {
+  background-image: url("../images/coffeedrink3.jpg");
+}
+
+

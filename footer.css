@@ -1,0 +1,107 @@
+.ribbon-bar {
+  display: flex;
+  justify-content: space-between; /* left and right sides */
+  align-items: center;
+  background-color: #D9931B; /* gold-ish coffee color */
+  padding: 15px 50px;
+  position: relative;
+  font-family: "Playfair Display", serif;
+  font-weight: bold;
+  color: white;
+}
+
+.ribbon-left span,
+.ribbon-right span {
+  margin: 0 15px;
+  font-family: "Playfair Display";
+}
+
+.ribbon-center {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%); /* center the circle */
+  background-color: #D9931B; /* match bar or slightly different */
+  border: 3px dashed black; /* optional border effect */
+  border-radius: 50%;
+  width: 100px;
+  height: 100px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 1.2em;
+  text-align: center;
+  z-index: 2;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.2);
+}
+
+/**.overallfooter{
+    background-image: url("../images/footerimage.jpg");
+    height: 400px;
+    background-size: cover;
+    background-repeat: no-repeat;
+    align-items: center;
+    justify-content: center;
+}
+**/
+.footer {
+    position: absolute;
+    background-image: url("../images/footerimage.jpg");
+    height: 400px;
+    background-size: cover;
+    width: 100%;
+    background-repeat: no-repeat;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+    flex-direction: column;
+}
+.footer-content {
+    font-family: "Playfair Display";
+    font-size: 3em;
+    color: beige;
+    text-align: center;
+    align-items: center;
+    margin: 60px 0px;
+    justify-content: center;
+
+}
+
+.subfooter {
+    display: flex;
+    place-items: center;
+    justify-content: center;
+    gap: 200px;
+    width: 800px;
+    align-items: center;
+    border: #D9931B 2px solid;
+    text-align: center;
+    padding: 10px 20px;
+}
+
+.subfooterleft {
+    font-family: "Playfair Display";
+    font-size: 22px;
+    font-weight: bold;
+    text-align: center;
+    color: beige;
+}
+
+.subfooterright {
+    font-family: "Playfair Display";
+    font-size: 22px;
+    font-weight: bold;
+    text-align: center;
+    color: beige;
+}
+
+.divider {
+    border: none;
+    border-top: 2px solid #D9931B; /* your color */
+    width: 2px;                    /* for vertical line */
+    height: auto;                  /* optional for horizontal */
+    margin: 0 20px;                /* spacing */
+}
+
+
+

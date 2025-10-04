@@ -1,0 +1,101 @@
+.hero {
+    background-color: black;
+    background-image: url("../images/bgimage1.1.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    height: 100vh;
+    width: 100%;
+    margin: 0px;
+    padding: 0%;
+}
+
+.herotitle {
+    font-size: 4em;
+    font-family: Playfair Display;
+    color: beige;
+    font-weight: bold;
+    padding-top: 10%;
+    text-align: left;
+    margin: 30px 0px;
+}
+.herosubtitle {
+    font-size: 24px;
+    font-family: Playfair Display;
+    font-weight: normal;
+    color: beige;
+    text-align: left;
+    margin: 30px 0px;
+}
+.explorebutton {
+    padding: 12px;
+    font-size: medium;
+    text-align: center;
+    font-weight: bold;
+    background-color: #6F4E37;
+    padding: 12px 30px;
+    border-radius: 8px;
+
+}
+
+.herokids {
+    padding-top: 4%;
+    padding-left: 10%;
+}
+
+/* NAVBAR CONTAINER */
+.main_nav {
+  position: absolute;     /* stays on top of bg image */
+  top: 0;
+  left: 0;
+  width: 100%;
+  display: flex;
+  justify-content: space-between; /* logo left, links right */
+  align-items: center;
+  padding: 15px 50px;
+  z-index: 10;
+  background: transparent; /* no background */
+}
+
+/* LEFT SIDE: LOGO + BRAND NAME */
+.navsection1 {
+  display: flex;
+  align-items: center;
+  gap: 4px; /* space between logo and text */
+  padding-left: 6%;
+}
+
+
+/* RIGHT SIDE: LINKS */
+.navsection2 a {
+  text-decoration: none;
+  color: beige;
+  font-weight: bold;
+  margin-left: 25px;
+  padding: 8px 15px;
+  border-radius: 6px;
+  transition: background 0.3s, color 0.3s;
+}
+
+/* Hover effect */
+.navsection2 a:hover {
+  background-color: #6F4E37; /* coffee brown */
+  color: white;
+}
+
+/* Active link */
+.navsection2 a.active {
+  background-color: #6F4E37;
+  color: white;
+}
+
+.explorebutton a:hover {
+    background-color: #6F4E37; /* coffee brown */
+    color: white;
+}
+
+
+
+
+
+
